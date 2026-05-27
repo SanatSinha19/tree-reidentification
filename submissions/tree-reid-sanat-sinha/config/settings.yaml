@@ -1,0 +1,22 @@
+model:
+  name: "tree_ground.pt"
+  path: "models/"
+detection:
+  confidence_threshold: 0.20
+  iou_threshold: 0.30
+  image_size: 640
+  target_classes: null
+output:
+  save_image: true
+  output_folder: "outputs/"
+  show_labels: true
+  show_confidence: true
+  box_color: [0, 200, 80]
+  box_thickness: 2
+  font_scale: 0.5
+reid:
+  similarity_threshold: 0.80
+  top_k_matches: 3
+  save_match_visualization: true
+  match_color_same: [0, 255, 255]
+  match_color_diff: [0, 200, 80]

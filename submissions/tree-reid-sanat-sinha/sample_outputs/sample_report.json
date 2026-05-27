@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-05-15T09:50:37.600772",
+  "images_processed": [
+    "Tree002.jpg",
+    "Tree013.png"
+  ],
+  "total_detections": 6,
+  "unique_trees": 4,
+  "duplicate_trees": 2,
+  "similarity_threshold": 0.8,
+  "per_image": [
+    {
+      "image": "Tree002.jpg",
+      "trees": [
+        {
+          "tree_id": "TREE-0001",
+          "box": [
+            0,
+            247,
+            361,
+            911
+          ],
+          "confidence": 0.943,
+          "source": "yolov8-finetuned"
+        },
+        {
+          "tree_id": "TREE-0002",
+          "box": [
+            316,
+            324,
+            802,
+            895
+          ],
+          "confidence": 0.939,
+          "source": "yolov8-finetuned"
+        },
+        {
+          "tree_id": "TREE-0003",
+          "box": [
+            1195,
+            478,
+            1524,
+            884
+          ],
+          "confidence": 0.917,
+          "source": "yolov8-finetuned"
+        },
+        {
+          "tree_id": "TREE-0004",
+          "box": [
+            781,
+            152,
+            1223,
+            892
+          ],
+          "confidence": 0.917,
+          "source": "yolov8-finetuned"
+        }
+      ]
+    },
+    {
+      "image": "Tree013.png",
+      "trees": [
+        {
+          "tree_id": "TREE-0004",
+          "box": [
+            0,
+            74,
+            415,
+            769
+          ],
+          "confidence": 0.913,
+          "source": "yolov8-finetuned"
+        },
+        {
+          "tree_id": "TREE-0003",
+          "box": [
+            367,
+            391,
+            680,
+            763
+          ],
+          "confidence": 0.885,
+          "source": "yolov8-finetuned"
+        }
+      ]
+    }
+  ],
+  "matched_pairs": [
+    {
+      "tree_id_a": "TREE-0003",
+      "tree_id_b": "TREE-0003",
+      "similarity": 0.9914000034332275,
+      "image_a": "Tree002.jpg",
+      "image_b": "Tree013.png"
+    },
+    {
+      "tree_id_a": "TREE-0004",
+      "tree_id_b": "TREE-0004",
+      "similarity": 0.9839000105857849,
+      "image_a": "Tree002.jpg",
+      "image_b": "Tree013.png"
+    }
+  ]
+}
